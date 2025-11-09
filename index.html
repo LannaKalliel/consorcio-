@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GL Consórcios — Imóveis & Veículos</title>
+  <meta name="description" content="GL Consórcios — soluções em consórcios de imóveis e veículos. Simule parcelas, veja nossa galeria de bens renderizados e fale conosco." />
+  <meta name="theme-color" content="#7a0f1a" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">GL</div>
+        <div>
+          <div style="font-weight:800">GL Consórcios</div>
+          <div style="font-size:13px;color:#fff;opacity:0.9">Consórcios de Imóveis & Veículos</div>
+        </div>
+      </div>
+      <nav aria-label="menu principal">
+        <a href="#galeria">Galeria</a>
+        <a href="#simulador">Simular</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <h1 id="hero-title">Realize o sonho do seu imóvel ou veículo com planejamento</h1>
+        <p class="lead">A GL Consórcios oferece planos flexíveis para quem quer conquistar bens de alto valor sem juros abusivos. Segurança, transparência e atendimento humanizado.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">
+          <a class="cta" href="#simulador">Fazer simulação agora</a>
+          <a class="cta secondary" href="mailto:glconsorciosk@gmail.com">Entrar em contato</a>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center">
+        <img src="https://images.pexels.com/photos/261146/pexels-photo-261146.jpeg" alt="Imagem destaque imóvel" style="width:100%;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,0.06)">
+        <div style="width:100%;display:flex;justify-content:space-between;gap:10px">
+          <div style="background:#fff;padding:10px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06);flex:1;text-align:center">
+            <div style="font-weight:700;color:var(--bordo)">Telefone</div>
+            <div style="color:var(--muted)"><a href="tel:+5564992395789" style="color:inherit;text-decoration:none">(64) 99239-5789</a></div>
+          </div>
+          <div style="background:#fff;padding:10px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06);flex:1;text-align:center">
+            <div style="font-weight:700;color:var(--bordo)">E-mail</div>
+            <div style="color:var(--muted)"><a href="mailto:glconsorciosk@gmail.com" style="color:inherit;text-decoration:none">glconsorciosk@gmail.com</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" aria-labelledby="galeria-title">
+      <h2 id="galeria-title">Confira alguns dos bens que você pode conquistar com a GL Consórcios.</h2>
+      <p style="color:var(--muted);margin-top:6px">Galeria com imagens renderizadas a título de exemplo — inspire-se no que é possível conquistar com planejamento e disciplina.</p>
+      <div class="gallery" style="margin-top:16px">
+        <article class="card"><img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae" alt="Casa 1"><div class="caption">Casa Sobrado — Alto Padrão</div></article>
+        <article class="card"><img src="https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg" alt="Casa 2"><div class="caption">Casa Moderna e Aconchegante</div></article>
+        <article class="card"><img src="https://images.pexels.com/photos/259588/pexels-photo-259588.jpeg" alt="Casa 3"><div class="caption">Casa Rural — Projeto dos Sonhos</div></article>
+        <article class="card"><img src="https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg" alt="Carro 1"><div class="caption">Veículo — Modelo Acessível e Confiável</div></article>
+        <article class="card"><img src="https://images.unsplash.com/photo-1551830820-330a71b99659" alt="Carro 2"><div class="caption">Caminhonete — Força e Versatilidade</div></article>
+        <article class="card"><img src="https://images.pexels.com/photos/120049/pexels-photo-120049.jpeg" alt="Carro 3"><div class="caption">RAM — Potência e Sofisticação</div></article>
+      </div>
+      <div style="text-align:center;margin-top:20px">
+        <button class="cta" onclick="document.getElementById('simulador').scrollIntoView({behavior:'smooth'})">Fazer simulação agora</button>
+      </div>
+    </section>
+
+    <section id="simulador" style="margin-top:26px">
+      <h2>Simule seu Consórcio</h2>
+      <div class="sim-box">
+        <form id="formSim" onsubmit="event.preventDefault(); calcular();">
+          <div class="sim-row">
+            <div><label for="valor">Valor do bem (R$)</label><input id="valor" type="number" value="200000"></div>
+            <div><label for="parcelas">Parcelas</label><input id="parcelas" type="number" value="120"></div>
+          </div>
+          <button class="cta" type="submit">Calcular</button>
+          <div id="resultado" class="result" style="display:none"></div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+  <footer>
+    <div class="container">© GL Consórcios — Todos os direitos reservados.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
